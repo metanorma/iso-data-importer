@@ -4,7 +4,7 @@ source "https://rubygems.org"
 
 gemspec
 
-gem "lutaml-model", "~> 0.8.164"
+gem "lutaml", "~> 0.12.0"
 gem "nokogiri"
 gem "rake"
 gem "rspec"
